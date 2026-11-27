@@ -13,8 +13,8 @@
 -->
 ## 🎯 What I do
 
-Passionate about **data** and **software engineering** — respecting good design patterns and principles  —  exploring and extracting useful information from data to building predictive models.
-Focused on improving my skills through projects, experimenting with new technologies, and refining both my code and design approach.
+Passionate about **data** and **software engineering** — always respecting good design patterns and principles  —  curious about exploring data and extracting useful information.
+Improving my skills through projects, experimenting with new technologies, and refining both my code and design approach.
 
 <table>
 <tr>
